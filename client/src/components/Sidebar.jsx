@@ -1,5 +1,5 @@
 import React from 'react';
-import { FiBarChart2, FiPlus, FiRepeat, FiCalendar, FiSettings, FiEdit3, FiUser, FiVideo, FiClipboard, FiFileText } from 'react-icons/fi';
+import { FiBarChart2, FiPlus, FiRepeat, FiCalendar, FiSettings, FiEdit3, FiVideo, FiClipboard, FiFileText } from 'react-icons/fi';
 import './Sidebar.css';
 
 const Sidebar = ({ activeSection, onSectionChange, isOpen, onClose, onToggle }) => {
@@ -53,15 +53,6 @@ const Sidebar = ({ activeSection, onSectionChange, isOpen, onClose, onToggle }) 
         </ul>
       </nav>
       
-      <div className="sidebar-footer">
-        <div className="user-info">
-          <div className="user-avatar"><FiUser /></div>
-          <div className="user-details">
-            <div className="user-name">Admin User</div>
-            <div className="user-role">Administrator</div>
-          </div>
-        </div>
-      </div>
     </div>
   );
 };

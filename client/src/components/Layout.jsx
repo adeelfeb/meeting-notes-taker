@@ -15,7 +15,7 @@ const Layout = () => {
   const location = useLocation();
   const navigate = useNavigate();
   const [activeSection, setActiveSection] = useState('dashboard');
-  const [sidebarOpen, setSidebarOpen] = useState(true);
+  const [sidebarOpen, setSidebarOpen] = useState(window.innerWidth > 500);
   const [tasks, setTasks] = useState([
     {
       id: 1,
@@ -83,13 +83,40 @@ const Layout = () => {
     }
   }, [sectionFromPath]);
 
+  // Handle window resize to manage sidebar state
+  React.useEffect(() => {
+    const handleResize = () => {
+      if (window.innerWidth <= 500) {
+        setSidebarOpen(false);
+      } else {
+        setSidebarOpen(true);
+      }
+    };
+
+    window.addEventListener('resize', handleResize);
+    return () => window.removeEventListener('resize', handleResize);
+  }, []);
+
   const handleSectionChange = (section) => {
     setActiveSection(section);
     navigate(`/dashboard/${section === 'dashboard' ? '' : section}`);
+    // Close sidebar on mobile after navigation
+    if (window.innerWidth <= 500) {
+      setSidebarOpen(false);
+    }
   };
 
   return (
     <div className={`layout${sidebarOpen ? '' : ' sidebar-closed'}`}>
+      {/* Mobile Toggle Button - Only visible at 500px and below */}
+      <button 
+        className="mobile-menu-toggle"
+        onClick={() => setSidebarOpen(true)}
+        aria-label="Open menu"
+      >
+        ☰
+      </button>
+      
       <Sidebar 
         activeSection={activeSection} 
         onSectionChange={handleSectionChange}
