@@ -79,7 +79,7 @@
 }
 
 /* Mobile Menu Toggle Button */
-.mobile-topbar { display: none; background-color: var(--coral-orange); }
+.mobile-topbar { display: none; background-color: var(--coral-orange); z-index: 999;}
 
 .mobile-menu-toggle {
   display: inline-flex;
