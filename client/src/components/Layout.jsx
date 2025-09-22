@@ -108,14 +108,16 @@ const Layout = () => {
 
   return (
     <div className={`layout${sidebarOpen ? '' : ' sidebar-closed'}`}>
-      {/* Mobile Toggle Button - Only visible at 500px and below */}
-      <button 
-        className="mobile-menu-toggle"
-        onClick={() => setSidebarOpen(true)}
-        aria-label="Open menu"
-      >
-        ☰
-      </button>
+      {/* Mobile Top Bar with Burger - visible at 500px and below */}
+      <div className="mobile-topbar">
+        <button 
+          className="mobile-menu-toggle"
+          onClick={() => setSidebarOpen(true)}
+          aria-label="Open menu"
+        >
+          ☰
+        </button>
+      </div>
       
       <Sidebar 
         activeSection={activeSection} 

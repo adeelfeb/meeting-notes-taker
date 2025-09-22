@@ -16,7 +16,7 @@
 }
 
 /* Layout */
-.meetings-page { padding: 24px; }
+.meetings-page { padding: 12px; }
 .meetings-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 20px; }
 .meetings-left { display: flex; flex-direction: column; gap: 16px; }
 .meeting-selector { display: flex; gap: 8px; margin-bottom: 8px; }
@@ -28,7 +28,10 @@
 .meet-card-head.head-with-actions { display:flex; align-items:center; justify-content:space-between; gap:12px; }
 .head-title { font-weight:700; }
 .head-actions { display:flex; gap:8px; }
-.meet-iframe { width:100%; height: 84vh; border:0; }
+.meet-iframe { width:100%; height: 70vh; border:0; }
+
+/* Add spacing between meeting iframe and notes section */
+.meeting-platform-section { margin-bottom: 20px; }
 
 .meetings-right { display:flex; flex-direction: column; gap: 16px; }
 .tasks-card, .notes-card { background:#fff; border:1px solid var(--border-color); border-radius:12px; box-shadow:0 2px 8px var(--shadow-light); }
@@ -87,11 +90,17 @@
 .primary-btn:disabled { opacity:.5; cursor:not-allowed; }
 
 /* Task selection at top of notes */
-.selection-row { display:flex; gap:12px; margin-top:8px; }
+.selection-row { display:flex; gap:12px; margin-top:8px; flex-wrap: wrap; }
 .selection-row.top { padding-left: 8px; border-top: none; }
-.filter-select { padding:8px 10px; border:1px solid var(--border-color); border-radius:8px; flex:1; }
-.tasks-select { padding:8px 10px; border:1px solid var(--border-color); border-radius:8px; flex:2; }
+.filter-select { padding:8px 10px; border:1px solid var(--border-color); border-radius:8px; flex:1; width:100%; min-width:0; box-sizing:border-box; }
+.tasks-select { padding:8px 10px; border:1px solid var(--border-color); border-radius:8px; flex:2; width:100%; min-width:0; box-sizing:border-box; }
 
 @media (max-width: 1024px) {
   .meetings-grid { grid-template-columns: 1fr; }
+}
+
+/* Mobile adjustments to prevent overflow of second select */
+@media (max-width: 640px) {
+  .selection-row { flex-direction: column; }
+  .filter-select, .tasks-select { flex: 1 1 auto; width: 100%; }
 }
