@@ -710,6 +710,51 @@ Warm regards,
     }
   ];
 
+  // Map each template category to a dashboard section with a specific color
+  const mapCategoryToSection = (category) => {
+    // Sections and colors requested by you
+    const SECTION_COLORS = {
+      UPCOMING: '#81C784',       // Fresh Mint
+      DUE_TODAY: '#FFB74D',      // Warm Amber
+      LATE: '#E57373',           // Soft Red
+      FOLLOW_UPS: '#64B5F6',     // Medium Sky Blue
+      HIGH_PRIORITY: '#F06292',  // Deep Coral
+    };
+
+    // Heuristic mapping from template category → dashboard section
+    switch (category) {
+      case 'professional-follow-up':
+      case 'customer-feedback':
+      case 'peer-communication':
+      case 'teacher-parent':
+      case 'consultant-outreach':
+      case 'networking':
+        return { label: 'Follow-Ups Tasks', color: SECTION_COLORS.FOLLOW_UPS };
+
+      case 'deadline-reminder':
+      case 'internal-team':
+      case 'service-project-update':
+      case 'event-invitation':
+      case 'interview':
+        return { label: 'Upcoming Tasks', color: SECTION_COLORS.UPCOMING };
+
+      case 'appointment-reminder':
+        return { label: 'Due Today Tasks', color: SECTION_COLORS.DUE_TODAY };
+
+      case 'payment-request':
+        return { label: 'Late Tasks', color: SECTION_COLORS.LATE };
+
+      case 'conflict-resolution':
+      case 'sales-copy':
+        return { label: 'High Priority Tasks', color: SECTION_COLORS.HIGH_PRIORITY };
+
+      case 'thank-you':
+      default:
+        // Default to Follow-Ups for miscellaneous templates
+        return { label: 'Follow-Ups Tasks', color: SECTION_COLORS.FOLLOW_UPS };
+    }
+  };
+
   const filteredTemplates = selectedCategory === 'all' 
     ? templates 
     : templates.filter(template => template.category === selectedCategory);
@@ -775,9 +820,19 @@ Warm regards,
           )}
           
           <div className="templates-grid">
-            {filteredTemplates.map(template => (
-              <div key={template.id} className="template-card">
-                <div className="template-header">
+            {filteredTemplates.map(template => {
+              const section = mapCategoryToSection(template.category);
+              return (
+                <div
+                  key={template.id}
+                  className="template-card"
+                  style={{
+                    borderColor: section.color,
+                    boxShadow: `0 2px 10px ${section.color}33`,
+                    background: `linear-gradient(0deg, ${section.color}14, ${section.color}0A)`
+                  }}
+                >
+                  <div className="template-header">
                   <h3>{template.title}</h3>
                   <button 
                     type="button"
@@ -788,12 +843,13 @@ Warm regards,
                     <FaCopy className="copy-icon" />
                     Copy
                   </button>
-                </div>
-                <div className="template-content">
+                  </div>
+                  <div className="template-content">
                   <p>{template.content}</p>
+                  </div>
                 </div>
-              </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       </div>
