@@ -86,37 +86,49 @@ const FollowUp = ({ tasks, setTasks, onNavigate }) => {
       <div className="followup-picker">
         <label className="picker-label">Which task do you want to follow up on?</label>
         <div className="picker-row">
-          <select
-            className="filter-select"
-            value={selectedType}
-            onChange={(e) => { setSelectedType(e.target.value); setSelectedTaskId(''); }}
-          >
-            {taskTypes.map(type => (
-              <option key={type} value={type}>
-                {type === 'all' ? 'All Task Types' : type.replace('-', ' ')}
-              </option>
-            ))}
-          </select>
-          <input
-            type="text"
-            className="search-input"
-            placeholder={selectedType === 'all' ? 'Search all tasks...' : `Search ${selectedType.replace('-', ' ')} tasks...`}
-            value={taskQuery}
-            onChange={(e) => setTaskQuery(e.target.value)}
-          />
-          <select
-            id="taskSelect"
-            className="filter-select"
-            value={selectedTaskId}
-            onChange={(e) => setSelectedTaskId(e.target.value)}
-          >
-            <option value="">{selectedType === 'all' ? 'Select a task...' : 'Select a task in this type...'}</option>
-            {tasksByRelevance.map(task => (
-              <option key={task.id} value={task.id}>
-                {task.name} {task.dateTime ? `— ${new Date(task.dateTime).toLocaleString()}` : ''}
-              </option>
-            ))}
-          </select>
+          <div className="picker-field">
+            <label className="field-label">Category</label>
+            <select
+              className="filter-select"
+              value={selectedType}
+              onChange={(e) => { setSelectedType(e.target.value); setSelectedTaskId(''); }}
+              title="Filter tasks by priority type (All, Due Today, Late, Upcoming, Follow-up, High Priority)"
+            >
+              {taskTypes.map(type => (
+                <option key={type} value={type}>
+                  {type === 'all' ? 'All Task Types' : type.replace('-', ' ')}
+                </option>
+              ))}
+            </select>
+          </div>
+          <div className="picker-field">
+            <label className="field-label">Search</label>
+            <input
+              type="text"
+              className="search-input"
+              placeholder={selectedType === 'all' ? 'Search all tasks...' : `Search ${selectedType.replace('-', ' ')} tasks...`}
+              value={taskQuery}
+              onChange={(e) => setTaskQuery(e.target.value)}
+              title="Search tasks by name or description. Type to filter the task list below."
+            />
+          </div>
+          <div className="picker-field">
+            <label className="field-label">Task</label>
+            <select
+              id="taskSelect"
+              className="filter-select"
+              value={selectedTaskId}
+              onChange={(e) => setSelectedTaskId(e.target.value)}
+              title="Select a specific task from the filtered list to add follow-up notes or mark as complete"
+            >
+              <option value="">{selectedType === 'all' ? 'Select a task...' : 'Select a task in this type...'}</option>
+              {tasksByRelevance.map(task => (
+                <option key={task.id} value={task.id}>
+                  {task.name} {task.dateTime ? `— ${new Date(task.dateTime).toLocaleString()}` : ''}
+                </option>
+              ))}
+            </select>
+          </div>
         </div>
       </div>
 
@@ -166,10 +178,24 @@ const FollowUp = ({ tasks, setTasks, onNavigate }) => {
                 placeholder="Write your follow-up note..."
                 value={newNote}
                 onChange={(e) => setNewNote(e.target.value)}
+                title="Enter your follow-up note here. This will be saved with a timestamp to track your progress."
               />
               <div className="actions-row">
-                <button className="primary-btn" onClick={handleAddNote} disabled={!newNote.trim()}>Save Note</button>
-                <button className="secondary-btn" onClick={handleMarkComplete}>Mark Task Complete</button>
+                <button 
+                  className="primary-btn" 
+                  onClick={handleAddNote} 
+                  disabled={!newNote.trim()}
+                  title={newNote.trim() ? "Save this follow-up note to the selected task" : "Enter a note first to save"}
+                >
+                  Save Note
+                </button>
+                <button 
+                  className="secondary-btn" 
+                  onClick={handleMarkComplete}
+                  title="Mark the selected task as completed and return to dashboard"
+                >
+                  Mark Task Complete
+                </button>
               </div>
             </div>
           </div>

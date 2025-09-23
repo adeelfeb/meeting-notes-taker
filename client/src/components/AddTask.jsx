@@ -70,7 +70,7 @@ const AddTask = () => {
       <div className="add-task-header">
         <div className="header-left">
           <div className="add-icon"><FiPlus /></div>
-          <h1>Add New Task</h1>
+          <h1>Don't Forget To Create Your Task</h1>
         </div>
       </div>
 
