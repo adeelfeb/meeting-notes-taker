@@ -23,7 +23,7 @@ const SiteFooter = () => {
         </div>
         <div className="foot-col">
           <div className="foot-title">Pages</div>
-          <Link to="/terms" className="foot-item">Terms of Service</Link>
+          <Link to="/privacy" className="foot-item">Terms of Service</Link>
         </div>
         <div className="foot-subscribe">
           <div className="foot-title">Subscribe</div>

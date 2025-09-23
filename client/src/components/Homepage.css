@@ -356,7 +356,10 @@
 
 /* Perks Section */
 .perks-section {
-  background: var(--soft-white);
+  /* Soft gradient background to reduce flat white */
+  background:
+    linear-gradient(180deg, rgba(124, 58, 237, 0.05), rgba(249, 115, 22, 0.05))
+    , var(--soft-white);
   padding: 80px 40px;
   color: var(--black);
 }
@@ -364,11 +367,20 @@
 .perks-container {
   max-width: 1200px;
   margin: 0 auto;
+  /* Elevated container with subtle border and shadow */
+  background: #ffffff;
+  border: 1px solid #e9eaf3;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(10, 42, 51, 0.08);
+  padding: 36px 28px;
 }
 
 .section-header {
   text-align: center;
   margin-bottom: 64px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
 }
 
 .section-tag {
@@ -401,14 +413,17 @@
 
 .perk-card {
   text-align: center;
-  padding: 32px 24px;
-  background: #f8f9fa;
-  border-radius: 12px;
-  transition: transform 0.2s ease;
+  padding: 28px 22px;
+  background: #ffffff;
+  border: 1px solid #eef0f6;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(10, 42, 51, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .perk-card:hover {
   transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(10, 42, 51, 0.10);
 }
 
 .perk-icon {
