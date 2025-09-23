@@ -23,6 +23,8 @@
   grid-template-columns: 1fr 2fr 1.5fr;
   gap: 16px;
   align-items: end;
+  justify-items: start;
+  text-align: left;
 }
 
 .picker-field {
@@ -30,6 +32,8 @@
   flex-direction: column;
   gap: 6px;
   text-align: left;
+  align-items: flex-start;
+  width: 100%;
 }
 
 .field-label {
@@ -38,6 +42,7 @@
   color: #374151;
   margin-bottom: 4px;
   text-align: left;
+  align-self: flex-start;
 }
 
 /* Responsive grid for larger screens */
@@ -106,6 +111,8 @@
   background-position: right 12px center;
   background-size: 16px;
   padding-right: 40px;
+  width: 100%;
+  text-align: left;
 }
 
 .filter-select:focus {
