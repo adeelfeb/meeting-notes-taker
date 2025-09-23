@@ -108,6 +108,58 @@ const Homepage = () => {
         </div>
       </section>
 
+      {/* Features Section (Detailed copy) */}
+      <section className="features-section">
+        <div className="features-container">
+          <div className="section-header">
+            <div className="section-tag">- Don’t Forget Your Home Page -</div>
+            <h2 className="section-title">You can’t afford to forget</h2>
+            <p className="section-subtitle">
+              Ever missed something important… and felt the fallout immediately? A meeting you forgot. A deadline you blew past. A client you lost because the follow-up never happened. One small slip can cost time, money, and trust.
+            </p>
+            <p className="section-subtitle">
+              This isn’t just an appointment scheduling platform. It’s your all-in-one business and life management tool — built to help you stay on top of every commitment without the stress.
+            </p>
+          </div>
+
+          <div className="features-content">
+            <div className="features-intro">With Don’t Forget, you can:</div>
+            <ul className="features-list">
+              <li className="feature-item">Book and manage appointments online with a personalized public booking page.</li>
+              <li className="feature-item">Accept payments instantly through secure Stripe or PayPal integration — no extra steps, no chasing invoices.</li>
+              <li className="feature-item">Send and receive confirmations right inside the platform — no outside email required.</li>
+              <li className="feature-item">Track tasks with color-coded reminders so you instantly know what’s urgent, due today, or overdue.</li>
+              <li className="feature-item">Organize follow-ups and important notes so every client, project, or event stays on your radar.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      {/* Audiences Section */}
+      <section className="audiences-section">
+        <div className="audiences-container">
+          <ul className="audiences-list">
+            <li className="audience-item"><strong>For the entrepreneur</strong>, this means more paid bookings and fewer no-shows.</li>
+            <li className="audience-item"><strong>For the student</strong>, this means scheduling study groups without messy group chats.</li>
+            <li className="audience-item"><strong>For the busy parent</strong>, this means keeping family events, appointments, and reminders in one place.</li>
+            <li className="audience-item"><strong>For the supervisor or virtual assistant</strong>, this means managing multiple calendars without losing track.</li>
+          </ul>
+        </div>
+      </section>
+
+      {/* Closing CTA Section */}
+      <section className="cta-section">
+        <div className="cta-container">
+          <p className="cta-copy">
+            No more scattered tools. No more missed opportunities. With Don’t Forget, you see everything in one clean, organized space — so you can work smarter, stay prepared, and protect your time. Don’t just manage your schedule. Own it.
+          </p>
+          <h3 className="cta-heading">Don’t Forget — Take Control Today!</h3>
+          <div className="cta-actions">
+            <button className="primary-btn" onClick={handleSignup}>Start Now — Keep Every Detail on Track!</button>
+            <button className="secondary-btn" onClick={handleGetStarted}>Go to Dashboard</button>
+          </div>
+        </div>
+      </section>
 
       <section className="perks-section">
         <div className="perks-container">
