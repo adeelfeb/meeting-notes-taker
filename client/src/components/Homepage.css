@@ -181,7 +181,10 @@
 
 /* Hero Section */
 .hero-section {
-  background: var(--soft-white);
+  background:
+    radial-gradient(1200px 500px at -10% -10%, rgba(124, 58, 237, 0.15), transparent 60%),
+    radial-gradient(900px 400px at 110% 10%, rgba(249, 115, 22, 0.15), transparent 60%),
+    linear-gradient(180deg, #ffffff, #fbfbfe);
   padding: 120px 40px 80px;
   min-height: 80vh;
   display: flex;
@@ -232,6 +235,25 @@
   line-height: 1.7;
   margin-top: 8px;
 }
+
+/* Inline CTA Link Style */
+.cta-inline {
+  display: inline-block;
+  margin-top: 10px;
+  font-weight: 800;
+  color: #0a2a33;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background:
+    linear-gradient(var(--soft-white), var(--soft-white)) padding-box,
+    linear-gradient(135deg, var(--lavender-pastel), var(--coral-orange)) border-box;
+  border: 2px solid transparent;
+  box-shadow: 0 8px 22px rgba(10, 42, 51, 0.10);
+  cursor: pointer;
+  transition: transform .15s ease, box-shadow .15s ease, background .2s ease;
+}
+.cta-inline:hover { transform: translateY(-2px); box-shadow: 0 12px 28px rgba(10,42,51,.14); }
+.cta-inline-lead { color: var(--coral-orange); }
 
 .hero-buttons {
   display: flex;
@@ -720,7 +742,7 @@
   }
   
   .hero-section {
-    padding: 60px 20px;
+    padding: 120px 20px 60px;
   }
   
   .hero-title {
@@ -860,13 +882,13 @@
 
 
 /* Features Section */
-.features-section { background:#ffffff; padding: 80px 40px; }
+.features-section { background:#ffffff; padding: 64px 40px; }
 .features-container { max-width:1200px; margin:0 auto; }
-.features-content { max-width: 1000px; margin: 0 auto; }
-.features-intro { font-weight:700; color:#0a2a33; margin: 0 0 12px 0; }
-.features-list { list-style:none; padding:0; margin:0; display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap:14px 28px; }
-.feature-item { position:relative; padding-left:28px; color:#5f6d5f; line-height:1.7; }
-.feature-item:before { content:""; position:absolute; left:0; top:10px; width:14px; height:14px; border-radius:50%; background: var(--lavender-pastel); box-shadow: 0 0 0 3px rgba(124,58,237,0.15); }
+.features-content { max-width: 1000px; margin: 0 auto; background: var(--soft-white); border:1px solid #eef0f6; border-radius:16px; padding: 24px 24px 16px; box-shadow: 0 10px 26px rgba(10,42,51,0.06); }
+.features-intro { font-weight:800; color:#0a2a33; margin: 0 0 12px 0; letter-spacing:.2px; }
+.features-list { list-style:none; padding:0; margin:0; display:grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap:10px 22px; }
+.feature-item { display:flex; align-items:flex-start; gap:12px; padding:12px 14px; color: var(--black); background:#ffffff; border:1px solid #eef0f6; border-radius:12px; box-shadow: 0 6px 18px rgba(10,42,51,0.04); }
+.feature-icon { width:28px; height:28px; border-radius:8px; display:flex; align-items:center; justify-content:center; background: var(--lavender-pastel); color: #000000; flex-shrink:0; }
 
 @media (max-width: 820px){
   .features-section { padding: 60px 20px; }
@@ -874,10 +896,11 @@
 }
 
 /* Audiences Section */
-.audiences-section { background:#f9fafb; padding: 60px 40px; }
+.audiences-section { background: linear-gradient(180deg, #f9fafb, #f5f7fb); padding: 60px 40px; }
 .audiences-container { max-width: 1100px; margin: 0 auto; }
-.audiences-list { list-style:none; padding:0; margin:0; display:grid; grid-template-columns: 1fr 1fr; gap: 16px 24px; }
-.audience-item { background:#ffffff; border:1px solid #eef0f6; border-radius:12px; padding:16px 18px; color:#0a2a33; box-shadow: 0 6px 18px rgba(10, 42, 51, 0.06); }
+.audiences-list { list-style:none; padding:0; margin:0; display:grid; grid-template-columns: 1fr 1fr; gap: 14px 20px; }
+.audience-item { background:#ffffff; border:1px solid #eef0f6; border-radius:14px; padding:16px 18px; color:#0a2a33; box-shadow: 0 10px 24px rgba(10, 42, 51, 0.06); transition: transform .15s ease, box-shadow .15s ease; }
+.audience-item:hover { transform: translateY(-2px); box-shadow: 0 14px 30px rgba(10,42,51,0.10); }
 
 @media (max-width: 900px){ .audiences-list { grid-template-columns: 1fr; } .audiences-section { padding: 50px 20px; } }
 
