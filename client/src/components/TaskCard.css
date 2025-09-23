@@ -1,5 +1,5 @@
 .task-card {
-  background: #F7F8FF; /* subtle lavender tint */
+  background: #F7F8FF; /* base subtle tint */
   border-radius: 12px;
   padding: 20px;
   margin-bottom: 16px;
@@ -9,6 +9,13 @@
   position: relative;
   overflow: hidden;
 }
+
+/* Light background tints per priority (matching left border color theme) */
+.task-card.upcoming { background: rgba(129, 199, 132, 0.10); }
+.task-card.due-today { background: rgba(255, 183, 77, 0.12); }
+.task-card.late { background: rgba(229, 115, 115, 0.12); }
+.task-card.follow-up { background: rgba(100, 181, 246, 0.12); }
+.task-card.high-priority { background: rgba(240, 98, 146, 0.12); }
 
 .task-card:hover {
   transform: translateY(-2px);

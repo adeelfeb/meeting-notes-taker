@@ -112,7 +112,7 @@
 }
 
 .stat-card {
-  background: #F7F8FF; /* subtle lavender tint */
+  background: #F7F8FF; /* base subtle tint */
   padding: 24px;
   border-radius: 12px;
   box-shadow: 0 2px 8px var(--shadow-light);
@@ -130,22 +130,27 @@
 
 .stat-card.upcoming {
   border-left-color: #81C784; /* Fresh Mint */
+  background: rgba(129, 199, 132, 0.12);
 }
 
 .stat-card.due-today {
   border-left-color: #FFB74D; /* Warm Amber */
+  background: rgba(255, 183, 77, 0.12);
 }
 
 .stat-card.late {
   border-left-color: #E57373; /* Soft Red */
+  background: rgba(229, 115, 115, 0.12);
 }
 
 .stat-card.follow-up {
   border-left-color: #64B5F6; /* Medium Sky Blue */
+  background: rgba(100, 181, 246, 0.12);
 }
 
 .stat-card.high-priority {
   border-left-color: #F06292; /* Deep Coral */
+  background: rgba(240, 98, 146, 0.12);
 }
 
 .stat-icon {

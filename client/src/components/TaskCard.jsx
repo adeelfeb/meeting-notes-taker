@@ -45,7 +45,7 @@ const TaskCard = ({ task, onEdit, onDelete, onView }) => {
   const priorityColor = getPriorityColor(task.priority);
 
   return (
-    <div className="task-card" style={{ borderLeftColor: priorityColor }}>
+    <div className={`task-card ${task.priority}`} style={{ borderLeftColor: priorityColor }}>
       <div className="task-header">
         <div className="task-priority">
           <div 
@@ -84,7 +84,7 @@ const TaskCard = ({ task, onEdit, onDelete, onView }) => {
         <p className="task-description">{task.description}</p>
       </div>
       
-      <div className="task-footer">
+      <div className="task-footer" style={{ borderTopColor: priorityColor }}>
         <div className="task-datetime">
           <div className="task-date">
             <span className="datetime-icon"><FiCalendarIcon size={16} /></span>

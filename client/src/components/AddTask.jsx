@@ -76,7 +76,7 @@ const AddTask = () => {
 
       <form onSubmit={handleSubmit} className="add-task-form">
         {/* Title (required) */}
-        <div className="form-group">
+        <div className="form-group full">
           <label className="form-label required">Title</label>
           <input
             type="text"
