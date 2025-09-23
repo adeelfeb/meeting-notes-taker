@@ -71,7 +71,7 @@ const Dashboard = ({ tasks, setTasks, onNavigate }) => {
         <div className="content-header">
           <div className="section-title">
             <span className="title-icon"><FiClipboard /></span>
-            <h2>Tasks Management</h2>
+            <h2>Review Your Dashboard</h2>
           </div>
         </div>
 
