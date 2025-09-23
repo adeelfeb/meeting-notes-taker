@@ -20,11 +20,19 @@ const Sidebar = ({ activeSection, onSectionChange, isOpen, onClose, onToggle }) 
     <div className={`sidebar ${isOpen ? 'open' : 'collapsed'}`}>
       <div className="sidebar-header">
         <div className="logo">
-          <div className="logo-icon"><FiEdit3 /></div>
-          <div className="logo-text">
-            <div className="logo-title">DONT FORGET</div>
-            <div className="logo-subtitle">Task Manager</div>
-          </div>
+          <a
+            className="logo-link"
+            href="/"
+            target="_blank"
+            rel="noopener noreferrer"
+            title="Open homepage in new tab"
+          >
+            <div className="logo-icon"><FiEdit3 /></div>
+            <div className="logo-text">
+              <div className="logo-title">DONT FORGET</div>
+              <div className="logo-subtitle">Task Manager</div>
+            </div>
+          </a>
           <button
             aria-label="Toggle sidebar"
             className="sidebar-toggle"
