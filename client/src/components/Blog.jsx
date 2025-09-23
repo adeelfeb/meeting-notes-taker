@@ -75,7 +75,7 @@ const Blog = () => {
     <section className="blog-section">
       <div className="blog-container">
         <div className="blog-header">
-          <h2 className="blog-title">Our Blog</h2>
+          <h2 className="blog-title">Don’t Forget to Read Our Blog</h2>
           <p className="blog-subtitle">
             Stay updated with the latest insights on productivity, task management, and work-life balance.
           </p>
