@@ -67,6 +67,7 @@
 .account-actions { display:flex; flex-wrap:wrap; gap:10px; }
 
 .primary-btn { background: #FF7043; color:#fff; border:none; padding:10px 14px; border-radius:8px; cursor:pointer; }
+.settings-content .primary-btn:hover { background:#e55a2b; box-shadow: 0 4px 12px rgba(229, 90, 43, 0.35); transform: translateY(-1px); }
 .secondary-btn { background: #A9B8FF; color: #000; border:none; padding:10px 14px; border-radius:8px; cursor:pointer; }
 .danger-btn { background: #FF7043; color:#fff; border:none; padding:10px 14px; border-radius:8px; cursor:pointer; }
 
