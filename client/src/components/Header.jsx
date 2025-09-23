@@ -34,7 +34,6 @@ const Header = () => {
       {/* Desktop Navigation */}
       <nav className="pill-nav desktop-nav">
         <Link to="/faq" className="pill-link">FAQs</Link>
-        <Link to="/about" className="pill-link" >About Us</Link>
         <Link to="/blog" className="pill-link">Blogs</Link>
         <Link to="/contact" className="pill-link">Contact Us</Link>
       </nav>
@@ -62,7 +61,6 @@ const Header = () => {
       >
         <nav className="mobile-nav" onClick={(e) => e.stopPropagation()}>
           <Link to="/faq" className="mobile-nav-link" onClick={closeMobileMenu}>FAQs</Link>
-          <Link to="/about" className="mobile-nav-link" onClick={closeMobileMenu}>About Us</Link>
           <Link to="/blog" className="mobile-nav-link" onClick={closeMobileMenu}>Blogs</Link>
           <Link to="/contact" className="mobile-nav-link" onClick={closeMobileMenu}>Contact Us</Link>
           

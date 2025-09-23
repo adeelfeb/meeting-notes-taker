@@ -16,7 +16,6 @@ const SiteFooter = () => {
         </div>
         <div className="foot-col">
           <div className="foot-title">Navigation</div>
-          <Link to="/about" className="foot-item">About</Link>
           <Link to="/blog" className="foot-item">Blog</Link>
           <Link to="/contact" className="foot-item">Contact</Link>
           <Link to="/faq" className="foot-item">FAQ</Link>
