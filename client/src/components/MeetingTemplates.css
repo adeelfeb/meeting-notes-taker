@@ -2,6 +2,7 @@
   padding: 24px;
   max-width: 1200px;
   margin: 0 auto;
+  background: #FAFAFA;
 }
 
 .templates-header {
@@ -27,7 +28,7 @@
 }
 
 .templates-sidebar {
-  background: white;
+  background: #F7F8FF;
   border-radius: 12px;
   padding: 24px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
@@ -61,7 +62,7 @@
 
 .category-select:focus {
   outline: none;
-  border-color: var(--primary);
+  border-color: #A9B8FF;
 }
 
 .select-icon {
@@ -104,7 +105,7 @@
 }
 
 .template-card {
-  background: white;
+  background: #F7F8FF;
   border-radius: 12px;
   padding: 24px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
@@ -123,7 +124,7 @@
   align-items: center;
   margin-bottom: 16px;
   padding-bottom: 12px;
-  border-bottom: 1px solid #f3f4f6;
+  border-bottom: 2px solid #A9B8FF;
 }
 
 .template-header h3 {
@@ -137,20 +138,37 @@
   display: flex;
   align-items: center;
   gap: 8px;
-  background: var(--primary);
-  color: white;
-  border: none;
+  background: #1e3a8a; /* base */
+  color: #ffffff;
+  border: 1px solid #172554;
   padding: 8px 16px;
   border-radius: 6px;
   font-size: 14px;
-  font-weight: 500;
+  font-weight: 600;
   cursor: pointer;
-  transition: all 0.2s ease;
+  transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
 }
 
 .copy-btn:hover {
-  background: var(--primary-dark);
+  background: #172554;
   transform: translateY(-1px);
+  box-shadow: 0 2px 8px rgba(23, 37, 84, 0.35);
+}
+
+/* Increase specificity to beat any global button styles */
+.template-card .template-header .copy-btn {
+  background-color: #0f172a !important; /* slate-900 */
+  border-color: #0b1220 !important;
+  color: #ffffff !important;
+}
+
+.template-card .template-header .copy-btn:hover {
+  background-color: #0b1220 !important;
+}
+
+.copy-btn:focus {
+  outline: none;
+  box-shadow: none;
 }
 
 .copy-icon {

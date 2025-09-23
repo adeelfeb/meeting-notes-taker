@@ -16,15 +16,15 @@
 }
 
 /* Layout */
-.meetings-page { padding: 12px; }
+.meetings-page { padding: 12px; background:#FAFAFA; }
 .meetings-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 20px; }
 .meetings-left { display: flex; flex-direction: column; gap: 16px; }
 .meeting-selector { display: flex; gap: 8px; margin-bottom: 8px; }
 .meeting-btn { padding: 8px 16px; border: 1px solid #d1d5db; background: #fff; border-radius: 8px; cursor: pointer; font-weight: 500; transition: all 0.2s; }
-.meeting-btn:hover { background: #f9fafb; }
-.meeting-btn.active { background: var(--coral-orange); color: #fff; border-color: var(--coral-orange); }
-.meet-card { background:#fff; border:1px solid var(--border-color); border-radius:12px; overflow:hidden; box-shadow:0 2px 8px var(--shadow-light); flex: 1; }
-.meet-card-head { padding:12px; border-bottom:1px solid var(--border-color); font-weight:700; }
+.meeting-btn:hover { background: #EDEFFF; }
+.meeting-btn.active { background: #FF7043; color: #fff; border-color: #FF7043; }
+.meet-card { background:#F7F8FF; border:1px solid var(--border-color); border-radius:12px; overflow:hidden; box-shadow:0 2px 8px var(--shadow-light); flex: 1; }
+.meet-card-head { padding:12px; border-bottom:2px solid #A9B8FF; font-weight:700; background:#FAFAFA; }
 .meet-card-head.head-with-actions { display:flex; align-items:center; justify-content:space-between; gap:12px; }
 .head-title { font-weight:700; }
 .head-actions { display:flex; gap:8px; }
@@ -34,8 +34,8 @@
 .meeting-platform-section { margin-bottom: 20px; }
 
 .meetings-right { display:flex; flex-direction: column; gap: 16px; }
-.tasks-card, .notes-card { background:#fff; border:1px solid var(--border-color); border-radius:12px; box-shadow:0 2px 8px var(--shadow-light); }
-.tasks-head { padding: 12px 16px; border-bottom:1px solid var(--border-color); }
+.tasks-card, .notes-card { background:#F7F8FF; border:1px solid var(--border-color); border-radius:12px; box-shadow:0 2px 8px var(--shadow-light); }
+.tasks-head { padding: 12px 16px; border-bottom:2px solid #A9B8FF; background:#FAFAFA; }
 .tasks-title { margin:0 0 8px 0; }
 .tasks-desc { margin:0; color:#6b7280; font-size:14px; }
 .meeting-tasks-scroll { padding: 16px; line-height:1.6; max-height: 260px; overflow-y:auto; }
@@ -56,7 +56,7 @@
   gap:6px; 
   transition: all 0.2s;
 }
-.copy-btn:hover { background:#f3f4f6; }
+.copy-btn:hover { background:#EDEFFF; }
 .copy-btn.copied { 
   background: #10b981; 
   color: #fff; 

@@ -1,5 +1,6 @@
 .followup-page {
   padding: 24px;
+  background: #FAFAFA;
 }
 
 .followup-picker {
@@ -39,7 +40,7 @@
 }
 
 .task-summary {
-  background: #fff;
+  background: #F7F8FF;
   border-radius: 12px;
   padding: 16px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
@@ -66,7 +67,7 @@
 }
 
 .followup-panel {
-  background: #fff;
+  background: #F7F8FF;
   border-radius: 12px;
   padding: 16px;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
@@ -85,10 +86,10 @@
 }
 
 .note-item {
-  border: 1px solid #eee;
+  border: 1px solid #e5e7eb;
   border-radius: 10px;
   padding: 12px;
-  background: #fafafa;
+  background: #FFFFFF;
 }
 
 .note-item.empty {
@@ -139,7 +140,7 @@
 }
 
 .primary-btn {
-  background: #2563eb;
+  background: #FF7043;
   color: white;
 }
 

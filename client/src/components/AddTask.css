@@ -1,6 +1,6 @@
 .add-task-container {
   padding: 32px;
-  background: var(--soft-white);
+  background: #FAFAFA;
   min-height: 100vh;
 }
 
@@ -9,10 +9,11 @@
   justify-content: space-between;
   align-items: center;
   margin-bottom: 32px;
-  background: #ffffff;
+  background: #F7F8FF;
   padding: 24px 32px;
   border-radius: 12px;
   box-shadow: 0 2px 8px var(--shadow-light);
+  border-bottom: 2px solid #A9B8FF;
 }
 
 .header-left {
@@ -24,7 +25,7 @@
 .add-icon {
   width: 40px;
   height: 40px;
-  background: #f5f5f5;
+  background: #EDEFFF;
   border-radius: 8px;
   display: flex;
   align-items: center;
@@ -53,17 +54,18 @@
 }
 
 .add-task-form {
-  background: #ffffff;
+  background: #FFFFFF;
   padding: 32px;
   border-radius: 12px;
   box-shadow: 0 2px 8px var(--shadow-light);
-  max-width: 600px;
+  max-width: 900px;
   margin: 0 auto;
 }
 
 .form-group {
-  display: flex;
-  flex-direction: column;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
   margin-bottom: 20px;
 }
 
@@ -98,8 +100,8 @@
 .form-select:focus,
 .form-textarea:focus {
   outline: none;
-  border-color: var(--lavender-pastel);
-  box-shadow: 0 0 0 3px rgba(169, 184, 255, 0.1);
+  border-color: #A9B8FF;
+  box-shadow: 0 0 0 3px rgba(169, 184, 255, 0.15);
 }
 
 .form-input::placeholder,
@@ -340,9 +342,9 @@
 .key-points-list li {
   padding: 12px 16px;
   margin-bottom: 8px;
-  background: #f8f9fa;
+  background: #FFFFFF;
   border-radius: 8px;
-  border-left: 4px solid var(--lavender-pastel);
+  border-left: 4px solid #A9B8FF;
   color: var(--black);
   font-size: 14px;
   line-height: 1.6;
@@ -484,6 +486,8 @@
   }
   
   .form-group {
+    grid-template-columns: 1fr;
+    gap: 12px;
     margin-bottom: 14px;
   }
   

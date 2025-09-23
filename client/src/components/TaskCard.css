@@ -1,10 +1,10 @@
 .task-card {
-  background: white;
+  background: #F7F8FF; /* subtle lavender tint */
   border-radius: 12px;
   padding: 20px;
   margin-bottom: 16px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
-  border-left: 4px solid #81C784;
+  border-left: 4px solid #A9B8FF;
   transition: all 0.2s ease;
   position: relative;
   overflow: hidden;
@@ -86,14 +86,14 @@
 .task-title {
   font-size: 18px;
   font-weight: 600;
-  color: #333;
+  color: #000000;
   margin-bottom: 8px;
   line-height: 1.4;
 }
 
 .task-description {
   font-size: 14px;
-  color: #666;
+  color: #4b5563;
   line-height: 1.5;
   margin: 0;
   display: -webkit-box;
@@ -107,7 +107,7 @@
   justify-content: space-between;
   align-items: center;
   padding-top: 16px;
-  border-top: 1px solid #f0f0f0;
+  border-top: 2px solid #A9B8FF;
 }
 
 .task-datetime {
@@ -147,13 +147,13 @@
 }
 
 .status-badge.pending {
-  background: #fff3e0;
-  color: #f57c00;
+  background: #FFF3E9;
+  color: #FF7043;
 }
 
 .status-badge.in-progress {
-  background: #e3f2fd;
-  color: #1976d2;
+  background: #EDEFFF;
+  color: #2b3a90;
 }
 
 .status-badge.completed {

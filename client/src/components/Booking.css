@@ -1,5 +1,6 @@
 .booking-page {
   padding: 24px;
+  background: #FAFAFA;
 }
 
 .booking-page .content-header {
@@ -42,7 +43,7 @@
 .details-card,
 .confirmation-card,
 .task-summary {
-  background: #fff;
+  background: #F7F8FF;
   border: 1px solid var(--border-color);
   border-radius: 12px;
   padding: 16px;
@@ -53,6 +54,8 @@
   font-weight: 700;
   color: var(--black);
   margin-bottom: 8px;
+  border-bottom: 2px solid #A9B8FF;
+  padding-bottom: 8px;
 }
 
 .section-desc {
@@ -68,8 +71,8 @@
 
 .date-input:focus {
   outline: none;
-  border-color: #006FA7;
-  box-shadow: 0 0 0 2px rgba(0, 111, 167, 0.1);
+  border-color: #A9B8FF;
+  box-shadow: 0 0 0 2px rgba(169, 184, 255, 0.2);
 }
 
 .slots-grid {
@@ -88,9 +91,9 @@
 }
 
 .slot-btn.selected {
-  background: var(--coral-orange);
-  color: #000;
-  border-color: var(--coral-orange);
+  background: #FF7043;
+  color: #fff;
+  border-color: #FF7043;
 }
 
 .form-row {
@@ -221,13 +224,19 @@
 /* Task Details Section Styles */
 .task-picker {
   margin-bottom: 16px;
+  background: #F7F8FF;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 16px;
 }
 
 .picker-label {
   display: block;
-  margin-bottom: 8px;
-  color: #555;
-  font-weight: 500;
+  margin-bottom: 10px;
+  color: #000000;
+  font-weight: 700;
+  border-bottom: 2px solid #A9B8FF;
+  padding-bottom: 6px;
 }
 
 .picker-row {
@@ -253,8 +262,8 @@
 
 .filter-select:focus {
   outline: none;
-  border-color: #006FA7;
-  box-shadow: 0 0 0 2px rgba(0, 111, 167, 0.1);
+  border-color: #A9B8FF;
+  box-shadow: 0 0 0 2px rgba(169, 184, 255, 0.2);
 }
 
 .task-title-row {
@@ -316,7 +325,7 @@
 .connect-booking-actions {
   margin-top: 16px;
   padding-top: 16px;
-  border-top: 1px solid #e5e7eb;
+  border-top: 2px solid #A9B8FF;
 }
 
 .connect-booking-btn {
