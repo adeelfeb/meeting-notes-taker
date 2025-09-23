@@ -66,7 +66,7 @@ const Sidebar = ({ activeSection, onSectionChange, isOpen, onClose, onToggle }) 
                   } else {
                     onSectionChange(item.id);
                   }
-                  if (onClose) onClose(); // Close sidebar on mobile after selection
+                  // Do not auto-close/collapse the sidebar on item click
                 }}
                 title={`${item.label}`}
               >
