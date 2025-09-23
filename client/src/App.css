@@ -151,9 +151,15 @@ body {
   }
 }
 
-/* Scrollbar Styling */
+/* Scrollbar Styling (global, thin and neutral) */
+html {
+  scrollbar-width: thin;           /* Firefox */
+  scrollbar-color: #cfcfcf #f1f1f1;/* Firefox */
+}
+
 ::-webkit-scrollbar {
-  width: 8px;
+  width: 6px;
+  height: 6px;
 }
 
 ::-webkit-scrollbar-track {
@@ -161,10 +167,10 @@ body {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: var(--coral-orange);
-  border-radius: 4px;
+  background: #cfcfcf;
+  border-radius: 6px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #FF7043;
+  background: #b5b5b5;
 }

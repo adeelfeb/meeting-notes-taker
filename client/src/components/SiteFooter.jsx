@@ -4,6 +4,7 @@ import { FiFeather } from 'react-icons/fi';
 import { FaRegCopyright } from 'react-icons/fa';
 
 const SiteFooter = () => {
+  const currentYear = new Date().getFullYear();
   return (
     <footer className="site-footer">
       <div className="footer-grid">
@@ -33,9 +34,10 @@ const SiteFooter = () => {
           </form>
         </div>
       </div>
-      <div style={{ maxWidth: 1200, margin: '8px auto 0', paddingTop: 8, borderTop: '1px solid #374151', textAlign: 'center', opacity: 0.85, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6 }}>
+      <div style={{ maxWidth: 1200, margin: '8px auto 0', paddingTop: 8, borderTop: '1px solid #374151', textAlign: 'center', opacity: 0.85, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 6, flexWrap: 'wrap' }}>
         <FaRegCopyright aria-label="Copyright" />
-        <span>All rights reserved since 2025</span>
+        <span>{currentYear} Don’t Forget — All rights reserved.</span>
+        <Link to="/privacy" className="foot-item" style={{ marginLeft: 6 }}>Privacy & Terms</Link>
       </div>
     </footer>
   );

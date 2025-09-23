@@ -1,17 +1,19 @@
 import React from 'react';
-import { FiBarChart2, FiPlus, FiRepeat, FiCalendar, FiSettings, FiEdit3, FiVideo, FiClipboard, FiFileText } from 'react-icons/fi';
+import { FiBarChart2, FiPlus, FiRepeat, FiCalendar, FiSettings, FiEdit3, FiVideo, FiClipboard, FiFileText, FiBookOpen, FiShield } from 'react-icons/fi';
 import './Sidebar.css';
 
 const Sidebar = ({ activeSection, onSectionChange, isOpen, onClose, onToggle }) => {
   const menuItems = [
     { id: 'dashboard', label: 'Dashboard', icon: <FiBarChart2 /> },
-    { id: 'add-task', label: 'Add Task', icon: <FiPlus /> },
-    { id: 'follow-up', label: 'Follow-ups', icon: <FiRepeat /> },
-    { id: 'meetings', label: 'Meetings', icon: <FiVideo /> },
-    { id: 'meeting-tasks', label: 'Meetings Tasks', icon: <FiClipboard /> },
-    { id: 'meeting-templates', label: 'Meeting Templates', icon: <FiFileText /> },
-    { id: 'booking', label: 'Booking', icon: <FiCalendar /> },
-    { id: 'settings', label: 'Settings', icon: <FiSettings /> }
+    { id: 'add-task', label: 'Create Task', icon: <FiPlus /> },
+    { id: 'follow-up', label: 'Follow Up', icon: <FiRepeat /> },
+    { id: 'booking', label: 'Public Booking', icon: <FiCalendar /> },
+    { id: 'settings', label: 'Settings', icon: <FiSettings /> },
+    { id: 'meeting-templates', label: 'What To Say', icon: <FiFileText /> },
+    { id: 'faq', label: 'FAQ', icon: <FiClipboard /> },
+    { id: 'contact', label: 'Contact Us', icon: <FiEdit3 /> },
+    { id: 'blog', label: 'Blog', icon: <FiBookOpen /> },
+    { id: 'privacy-terms', label: 'Privacy & Terms', icon: <FiShield /> }
   ];
 
   return (
@@ -41,9 +43,24 @@ const Sidebar = ({ activeSection, onSectionChange, isOpen, onClose, onToggle }) 
               <button
                 className={`nav-link ${activeSection === item.id ? 'active' : ''}`}
                 onClick={() => {
-                  onSectionChange(item.id);
+                  const openInNewTab = ['faq', 'contact', 'blog', 'privacy-terms'].includes(item.id);
+                  const topLevelMap = {
+                    'faq': '/faq',
+                    'contact': '/contact',
+                    'blog': '/blog',
+                    'privacy-terms': '/privacy'
+                  };
+                  const path = openInNewTab
+                    ? topLevelMap[item.id]
+                    : `/dashboard/${item.id === 'dashboard' ? '' : item.id}`;
+                  if (openInNewTab) {
+                    window.open(path, '_blank', 'noopener,noreferrer');
+                  } else {
+                    onSectionChange(item.id);
+                  }
                   if (onClose) onClose(); // Close sidebar on mobile after selection
                 }}
+                title={`${item.label}`}
               >
                 <span className="nav-icon">{item.icon}</span>
                 <span className="nav-label">{item.label}</span>

@@ -11,7 +11,7 @@ export default function Contact() {
     <section className="contact-section" id="contact">
       <div className="contact-wrapper">
         <div className="contact-left">
-          <h2 className="contact-left-title">Contact Us</h2>
+          <h2 className="contact-left-title">Don’t Forget To Contact Us</h2>
           <p className="contact-left-desc">
             Not sure what you need? Our team will be happy to listen and
             suggest ideas you may not have considered.

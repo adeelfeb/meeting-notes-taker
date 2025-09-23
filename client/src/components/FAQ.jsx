@@ -54,19 +54,35 @@ const FAQ = () => {
       <Header />
       <div className="homepage-container" style={{ maxWidth: '900px', margin: '0 auto', padding: '2rem'
         ,marginTop:'100px'}}>
-        <h2>Don’t Forget To Read Our FAQ</h2>
+        <h2 style={{
+          fontSize: '44px',
+          fontWeight: 800,
+          textAlign: 'center',
+          letterSpacing: '0.2px',
+          margin: '0 0 20px 0',
+          color: 'var(--black)'
+        }}>Don’t Forget To Read Our FAQ</h2>
 
-        <div className="accordion">
-          {faqs.map((item, idx) => (
-            <div className="acc-item" key={idx}>
-              <div className="acc-head" onClick={() => toggle(idx)}>
-                {item.q} <span>{openIndex === idx ? '−' : '+'}</span>
+        <div style={{
+          background: '#F5F7FF',
+          border: '1px solid #E6EAFF',
+          borderRadius: '16px',
+          padding: '24px',
+          margin: '24px 0 72px',
+          boxShadow: '0 10px 30px rgba(0,0,0,0.06)'
+        }}>
+          <div className="accordion">
+            {faqs.map((item, idx) => (
+              <div className="acc-item" key={idx}>
+                <div className="acc-head" onClick={() => toggle(idx)}>
+                  {item.q} <span>{openIndex === idx ? '−' : '+'}</span>
+                </div>
+                {openIndex === idx && (
+                  <div className="acc-body">{item.a}</div>
+                )}
               </div>
-              {openIndex === idx && (
-                <div className="acc-body">{item.a}</div>
-              )}
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
       </div>
       <SiteFooter />

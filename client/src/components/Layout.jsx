@@ -10,6 +10,10 @@ import MeetingTemplates from './MeetingTemplates';
 import Booking from './Booking';
 import Meetings from './Meetings';
 import './Layout.css';
+import FAQ from './FAQ';
+import Contact from './Contact';
+import Blog from './Blog';
+import PrivacyPolicy from './PrivacyPolicy';
 
 const Layout = () => {
   const location = useLocation();
@@ -137,6 +141,11 @@ const Layout = () => {
           <Route path="meeting-templates" element={<MeetingTemplates />} />
           <Route path="settings" element={<Settings />} />
           <Route path="booking" element={<Booking />} />
+          <Route path="faq" element={<FAQ />} />
+          <Route path="contact" element={<Contact />} />
+          <Route path="blog" element={<Blog />} />
+          {/* Temporarily route Privacy & Terms to PrivacyPolicy until separate Terms page exists */}
+          <Route path="privacy-terms" element={<PrivacyPolicy />} />
           <Route path="*" element={<Navigate to="/dashboard" replace />} />
         </Routes>
       </div>
